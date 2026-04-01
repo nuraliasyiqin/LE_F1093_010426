@@ -1,0 +1,102 @@
+/* GENERAL */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link {
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* ACTIVE MENU */
+.nav-link.active {
+    font-weight: bold;
+    color: #ffc107 !important;
+}
+
+/* LOGIN CARD */
+.card {
+    border-radius: 15px;
+    border: none;
+}
+
+.card h3 {
+    font-weight: bold;
+}
+
+/* BUTTON */
+.btn {
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* HOME PROFILE CARD */
+.card p {
+    margin: 0;
+}
+
+/* CAROUSEL IMAGE */
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* MOBILE */
+@media (max-width: 768px){
+    .carousel-item img {
+        height: 250px;
+    }
+}
+
+/* TOOLTIP CUSTOM */
+.tooltip-inner {
+    background-color: #000;
+    color: #fff;
+    font-size: 14px;
+}
+
+/* FORM */
+form input,
+form select {
+    border-radius: 10px;
+}
+
+/* RANGE SLIDER */
+.form-range::-webkit-slider-thumb {
+    background-color: #0d6efd;
+}
+
+.form-range::-moz-range-thumb {
+    background-color: #0d6efd;
+}
+
+#dayValue {
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+/* BOOKING PAGE */
+h3 {
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
